@@ -1,0 +1,16 @@
+# **Educational Use & Copyright Disclaimer**
+
+### **1. Purpose and Intended Audience**
+Please be advised that this website and all of its associated pages, content, text, graphics, and multimedia elements have been created strictly for non-commercial, educational purposes as part of a Year 9 English school assignment in South Australia. The intended and authorized audience for this website is strictly limited to my Year 9 English teacher, school assessment staff, and relevant educational evaluators for the sole purpose of academic grading and review. This website is not intended for public distribution, commercial exploitation, advertising, monetization, or general public consumption.
+
+### **2. Use of Third-Party Sources, Opinions, and Perspectives**
+Throughout this website, references are made to external sources, articles, research, quotes, commentary, and the viewpoints of various third-party authors, creators, journalists, and commentators. All third-party opinions, arguments, and statements expressed or referenced on this site belong solely to their respective original authors and do not necessarily reflect my personal views, the views of my school, or the views of the South Australian Department for Education. External sources are included exclusively to provide context, evidence, analysis, and multiple perspectives as required by the Year 9 English curriculum. While every effort has been made to accurately represent and cite these sources, I make no representations or warranties regarding the absolute accuracy, completeness, or currency of any third-party information presented here.
+
+### **3. Copyright and Fair Dealing Notice**
+No copyright infringement is intended anywhere on this website. All trademarks, service marks, trade names, product names, logos, images, videos, text excerpts, and other intellectual property appearing on this site are the property of their respective owners. Where copyrighted material has been included, it is used strictly for the purpose of research, study, criticism, or review under the Fair Dealing provisions of the Copyright Act 1968 (Cth) (Australia), as well as applicable educational fair use principles. I do not claim ownership over any third-party materials, media, or intellectual property utilized in the creation of this school project, and full credit is attributed to the original creators wherever possible.
+
+### **4. Content Removal and Contact Information**
+I respect the intellectual property rights of all creators and publishers. If you are the rightful owner of any content, image, text, or media featured on this website and believe that its inclusion does not fall within educational fair dealing, or if you simply wish to have your material credited differently or removed entirely from this school project, please contact me directly. Upon receiving a valid request, I will promptly review and remove or update the specified material.
+
+# **For any inquiries, concerns, attribution updates, or removal requests, please email me at:** **akein.thilakarathna579@schools.sa.edu.au**
+`
