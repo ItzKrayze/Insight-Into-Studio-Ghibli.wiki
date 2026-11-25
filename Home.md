@@ -7,5 +7,5 @@ All the copyright and legal info is in the sidebar. That includes the disclaimer
 Thanks for stopping by.
 Akein Thilakarathna
 
-![Kiki's Delivery Service poster](https://m.media-amazon.com/images/S/pv-target-images/b7c6b9756d1fcc53987ae7ba88b1cb04d3daa47db2ffa11f88cbc57a8deb7683.jpg)
+<img src="https://media-amazon.com" alt="Kiki's Delivery Service poster" width="300">
 
